@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://meyeringn.goatcounter.com; connect-src 'self' https://meyeringn.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<title>Step-Free PA: Can you tell before you ride?</title>
+<meta name="description" content="A weekly, nonpartisan check of how much accessibility information Pennsylvania's transit agencies publish for trip planning apps: stops, vehicles and station paths.">
+<meta name="theme-color" content="#14213d">
+<meta property="og:title" content="Step-Free PA">
+<meta property="og:description" content="Can you tell before you ride? A weekly check of the accessibility data every Pennsylvania transit agency publishes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://meyeringn.github.io/step-free-PA/">
+<meta property="og:image" content="https://meyeringn.github.io/step-free-PA/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Share card for Step-Free PA: the headline Can you tell before you ride? beside a gold transit line whose stops show question marks, leading to a gold keystone with a ramp symbol.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M6 8h52l-8 50H14z' fill='%23f5b700'/%3E%3Cpath d='M17 46h30v-6l-30-14z' fill='%2314213d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+
+<header class="top">
+  <div class="wrap top__inner">
+    <a class="brand" href="./">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M6 8h52l-8 50H14z" fill="#f5b700"/><path d="M17 46h30v-6l-30-14z" fill="#14213d"/></svg>
+      <span class="brand__name">Step-Free PA</span>
+    </a>
+    <button type="button" class="lang" id="langBtn" lang="es">Español</button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero__inner">
+      <div class="hero__text">
+        <p class="kicker" data-i18n="kicker">A weekly check of Pennsylvania transit data</p>
+        <h1 id="h1" data-i18n="h1">Can you tell before you ride?</h1>
+        <p class="lede" data-i18n="lede">Trip planning apps learn whether a stop or a bus is accessible from the data each transit agency publishes. Step-Free PA checks every week how much of that information Pennsylvania's agencies actually fill in.</p>
+        <p class="checked" id="checked"></p>
+      </div>
+      <svg class="hero__line" viewBox="0 0 520 300" aria-hidden="true" focusable="false">
+        <path d="M20 250 H170 Q200 250 215 225 L270 120 Q285 95 315 95 H500" fill="none" stroke="#f5b700" stroke-width="14" stroke-linecap="round"/>
+        <path d="M20 250 H170 Q200 250 215 225 L270 120 Q285 95 315 95 H500" fill="none" stroke="#14213d" stroke-width="3" stroke-dasharray="2 22" stroke-linecap="round"/>
+        <g class="hero__stop"><circle cx="60" cy="250" r="17" fill="#fff" stroke="#14213d" stroke-width="5"/><text x="60" y="257" text-anchor="middle">?</text></g>
+        <g class="hero__stop"><circle cx="140" cy="250" r="17" fill="#fff" stroke="#14213d" stroke-width="5"/><text x="140" y="257" text-anchor="middle">?</text></g>
+        <g class="hero__stop"><circle cx="242" cy="172" r="17" fill="#fff" stroke="#14213d" stroke-width="5"/><text x="242" y="179" text-anchor="middle">?</text></g>
+        <g class="hero__key">
+          <path d="M335 40 h110 l-17 108 h-76 z" fill="#f5b700" stroke="#14213d" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M362 126 h56 v-12 l-56 -26 z" fill="#14213d"/>
+        </g>
+        <g class="hero__stop"><circle cx="470" cy="95" r="17" fill="#fff" stroke="#14213d" stroke-width="5"/><text x="470" y="102" text-anchor="middle">?</text></g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="band band--summary" aria-labelledby="summaryH">
+    <div class="wrap">
+      <h2 id="summaryH" data-i18n="summaryH">Pennsylvania at a glance</h2>
+      <div id="summary" class="tiles"></div>
+      <p class="pending" id="pending" hidden data-i18n="pending">The first weekly check hasn't run yet. Numbers will appear here after it does.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="whyH">
+    <div class="wrap">
+      <div class="why">
+        <h2 id="whyH" data-i18n="whyH">Why this matters</h2>
+        <p data-i18n="why1">Apps don't visit stops. They show what an agency puts in its GTFS feed, the public data file behind its schedules. When a field is blank, the app can't say whether you can board, so many Disabled riders find out at the curb.</p>
+        <p class="callout" data-i18n="why2">A blank answer doesn't mean a stop is inaccessible. It means the agency hasn't said.</p>
+      </div>
+      <div class="checkwrap">
+        <h2 id="checksH" data-i18n="checksH">What we check</h2>
+        <dl class="checks">
+          <div><dt data-i18n="cStopsH">Stops</dt><dd><span data-i18n="cStops">Does each stop or platform say whether you can board with a wheelchair?</span> <span class="field"><span data-i18n="field">GTFS field:</span> <code>wheelchair_boarding</code></span></dd></div>
+          <div><dt data-i18n="cTripsH">Trips</dt><dd><span data-i18n="cTrips">Does each scheduled trip say whether the vehicle has a wheelchair space?</span> <span class="field"><span data-i18n="field">GTFS field:</span> <code>wheelchair_accessible</code></span></dd></div>
+          <div><dt data-i18n="cStationsH">Stations</dt><dd><span data-i18n="cStations">For agencies with stations: are the paths from the street to the platform published, elevators included?</span> <span class="field"><span data-i18n="field">GTFS field:</span> <code>pathways.txt</code></span></dd></div>
+          <div><dt data-i18n="cSchedH">Schedule</dt><dd><span data-i18n="cSched">Does the schedule in the feed still run? An expired schedule can drop out of trip planners.</span> <span class="field"><span data-i18n="field">GTFS field:</span> <code>calendar.txt</code></span></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--list" aria-labelledby="listH">
+    <div class="wrap">
+      <h2 id="listH" data-i18n="listH">Every agency</h2>
+      <div class="controls">
+        <div class="control control--search">
+          <label for="q" data-i18n="search">Find an agency or county</label>
+          <div class="search">
+            <input id="q" type="search" autocomplete="off" spellcheck="false" aria-describedby="qHelp">
+            <button type="button" id="qClear" class="btn btn--quiet" data-i18n="clear" hidden>Clear</button>
+          </div>
+          <p id="qHelp" class="help" data-i18n="searchHelp">For example: Allegheny, Erie or LANTA.</p>
+        </div>
+        <div class="control">
+          <label for="sort" data-i18n="sort">Sort by</label>
+          <select id="sort"></select>
+        </div>
+      </div>
+      <p id="shown" class="shown" role="status"></p>
+      <ul id="cards" class="cards"></ul>
+      <noscript><p class="pending"><span>This page needs JavaScript to show the scorecard. You can still download the data:</span> <a href="data/scorecard.csv">data/scorecard.csv</a></p></noscript>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="agenciesH">
+    <div class="wrap two">
+      <div>
+        <h2 id="agenciesH" data-i18n="agenciesH">For transit agencies</h2>
+        <p data-i18n="agencies1">These fields are free to fill in, and you control them. GTFS has a step-by-step guide. When your updated feed is online, this page picks it up the next Monday.</p>
+        <p><a href="https://gtfs.org/schedule/examples/pathways/" data-i18n="agenciesGuide">GTFS guide to accessibility data</a></p>
+      </div>
+      <div>
+        <h2 id="dataH" data-i18n="dataH">Get the data</h2>
+        <ul class="plain">
+          <li><a href="data/scorecard.csv" data-i18n="dataCsv">Scorecard (CSV)</a></li>
+          <li><a href="data/scorecard.json" data-i18n="dataJson">Full results (JSON)</a></li>
+          <li><a href="receipts/feeds.json" data-i18n="dataReceipts">Download receipts (JSON)</a></li>
+        </ul>
+        <p class="small" data-i18n="dataLicense">Data: CC BY 4.0. Code: MIT. Please credit Step-Free PA.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="methodH">
+    <div class="wrap two">
+      <div>
+        <h2 id="methodH" data-i18n="methodH">How it works</h2>
+        <ul id="method" class="bullets"></ul>
+        <p data-i18n="scope">Who's included: Pennsylvania public transit agencies that report to the National Transit Database and publish a GTFS feed listed in Transitland Atlas.</p>
+        <p><a href="https://github.com/meyeringn/step-free-PA/issues/new?template=data-error.yml" data-i18n="suggest">Missing an agency? Tell us</a></p>
+      </div>
+      <div>
+        <h2 id="sourcesH" data-i18n="sourcesH">Sources</h2>
+        <ul id="sources" class="plain"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p data-i18n="footerAbout">Independent and nonpartisan. Not affiliated with any transit agency or government. Built by Nico Meyering, a Disabled transit rider in Philadelphia.</p>
+    <p data-i18n="footerPrivacy">No account and no cookies. Visits are counted anonymously with GoatCounter, page path only.</p>
+    <p><a href="https://github.com/meyeringn/step-free-PA" data-i18n="footerCode">Source code and issues on GitHub</a> · <a href="https://github.com/meyeringn/step-free-PA/blob/main/ACCESSIBILITY.md" data-i18n="a11y">Accessibility statement</a> · <span id="version"></span></p>
+  </div>
+</footer>
+
+<script src="js/feeds.js"></script>
+<script src="js/scorecard-data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+<script src="js/gc.js"></script>
+<script data-goatcounter="https://meyeringn.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
