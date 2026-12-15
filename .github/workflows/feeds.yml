@@ -45,6 +45,11 @@ jobs:
         run: node scripts/check-feeds.js
       - name: Run the tests on the new data
         run: npm test
+      - name: Show the results (pull requests)
+        if: github.event_name == 'pull_request'
+        run: |
+          { echo '## Feed check results'; echo; sed -n '/numbers:start/,/numbers:end/p' README.md | sed '1d;$d'; echo; echo '```csv'; cat data/scorecard.csv; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          cat data/scorecard.csv
       - name: Save the results for review (pull requests)
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
