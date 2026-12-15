@@ -1,1 +1,34 @@
 agency_id,agency,ntd_id,status,numbers_from,stops,stops_boarding_yes,stops_boarding_no,stops_boarding_unknown,trips,trips_vehicle_yes,trips_vehicle_no,trips_vehicle_unknown,stations,station_entrances,pathways,elevator_pathways,levels_file,service_last_day,main_counties
+amtran,Altoona Metro Transit,30011,ok,2026-12-15,502,0,0,502,2268,0,0,2268,0,0,0,0,no,2027-01-30,Blair
+ata,Area Transit Authority,30196,ok,2026-12-15,204,0,0,204,1395,0,0,1395,0,0,0,0,no,2027-02-28,Clearfield; McKean; Jefferson; Elk; Clarion; Cameron
+bcta,Beaver County Transit Authority,30023,ok,2026-12-15,241,0,0,241,257,0,0,257,0,0,0,0,no,2026-12-31,Beaver; Allegheny
+barta,Berks Area Regional Transportation Authority,30024,ok,2026-12-15,904,0,0,904,2578,0,0,2578,0,0,0,0,no,2027-01-03,Berks
+butler,Butler Transit Authority,30141,ok,2026-12-15,204,0,0,204,98,0,0,98,0,0,0,0,no,2027-12-31,Butler; Allegheny
+camtran,Cambria County Transit Authority,30012,ok,2026-12-15,585,0,0,585,1059,0,0,1059,0,0,0,0,no,2028-06-30,Cambria; Somerset; Blair
+capital-area,Capital Area Transit,30014,ok,2026-12-15,1394,0,0,1394,1445,0,0,1445,0,0,0,0,no,2026-12-31,Dauphin; Cumberland; York
+cata-centre,Centre County Transit Authority,30054,ok,2026-12-15,321,0,0,321,7870,0,0,7870,0,0,0,0,no,2027-05-09,Centre
+colts,County of Lackawanna Transit System,30025,ok,2026-12-15,1424,0,0,1424,681,0,0,681,0,0,0,0,no,2026-12-31,Lackawanna; Luzerne
+cata-crawford,Crawford Area Transportation Authority,30185,ok,2026-12-15,277,0,0,277,989,0,0,989,0,0,0,0,no,2030-12-14,Crawford; Venango
+best,Endless Mountains Transportation Authority,30170,ok,2026-12-15,144,0,0,144,560,0,0,560,0,0,0,0,no,2026-12-31,Bradford; Tioga; Sullivan
+emta,Erie Metropolitan Transit Authority,30013,ok,2026-12-15,1297,0,0,1297,2365,0,0,2365,0,0,0,0,no,2027-02-13,Erie
+fact,Fayette Area Coordinated Transportation,30087,ok,2026-12-15,156,0,0,156,154,0,0,154,0,0,0,0,no,2027-01-31,Fayette; Allegheny
+freedom,Freedom Transit,30111,ok,2026-12-15,139,0,0,139,99,0,0,99,0,0,0,0,no,2026-12-31,Washington; Allegheny
+hazleton,Hazleton Public Transit,30093,ok,2026-12-15,106,0,0,106,352,0,0,352,0,0,0,0,no,2027-12-31,Luzerne; Carbon; Schuylkill
+indigo,Indiana County Transit Authority,30177,ok,2026-12-15,292,0,0,292,1307,1307,0,0,0,0,0,0,no,2027-06-30,Indiana; Westmoreland; Jefferson
+lebanon,Lebanon Transit,30095,ok,2026-12-15,158,0,0,158,212,0,0,212,0,0,0,0,no,2028-12-30,Lebanon; Dauphin; Lancaster
+lanta,Lehigh and Northampton Transportation Authority,30010,ok,2026-12-15,2165,0,0,2165,4659,0,0,4659,0,0,0,0,no,2027-01-24,Lehigh; Northampton; Carbon
+lats,Lower Anthracite Transit System,30116,ok,2026-12-15,71,0,0,71,43,0,0,43,0,0,0,0,no,2027-01-30,Northumberland; Snyder
+lcta,Luzerne County Transportation Authority,30015,ok,2026-12-15,687,0,0,687,788,788,0,0,0,0,0,0,no,2030-12-14,Luzerne; Lackawanna
+mid-county,Mid-County Transit Authority,30194,ok,2026-12-15,35,0,0,35,123,0,0,123,0,0,0,0,no,2027-12-31,Armstrong
+mmvta,Mid Mon Valley Transit Authority,30061,ok,2026-12-15,284,0,0,284,480,0,0,480,0,0,0,0,no,2027-01-17,Washington; Allegheny; Westmoreland; Fayette
+mcta,Monroe County Transit Authority,30137,ok,2026-12-15,218,218,0,0,418,418,0,0,0,0,0,0,no,2027-04-03,Monroe
+new-castle,New Castle Area Transit Authority,30151,ok,2026-12-15,127,0,0,127,1501,0,0,1501,0,0,0,0,no,2027-12-30,Lawrence; Butler; Mercer
+prt,Pittsburgh Regional Transit,30022,ok,2026-12-15,6354,0,0,6354,15853,15853,0,0,0,0,0,0,no,2027-02-20,Allegheny; Beaver; Westmoreland
+part,Pottstown Area Rapid Transit,30077,ok,2026-12-15,49,0,0,49,214,0,0,214,0,0,0,0,no,2026-12-31,Montgomery
+rabbittransit,rabbittransit,30027,ok,2026-12-15,718,0,0,718,3172,0,0,3172,0,0,0,0,no,2027-05-31,York; Adams; Dauphin; Lancaster
+rrta,Red Rose Transit Authority,30018,ok,2026-12-15,1270,0,0,1270,2135,0,0,2135,0,0,0,0,no,2027-01-03,Lancaster
+rvta,River Valley Transit Authority,30026,ok,2026-12-15,1260,0,0,1260,3636,0,0,3636,0,0,0,0,no,2027-08-17,Lycoming
+sts,Schuylkill Transportation System,30127,ok,2026-12-15,360,0,0,360,690,0,0,690,0,0,0,0,no,2027-12-31,Schuylkill
+svss,Shenango Valley Shuttle Service,30055,ok,2026-12-15,160,0,0,160,91,0,0,91,0,0,0,0,no,2027-12-24,Mercer
+septa,Southeastern Pennsylvania Transportation Authority,30019,ok,2026-12-15,13583,13122,454,7,46784,42266,4518,0,14,46,857,27,yes,2027-02-20,Philadelphia; Delaware; Montgomery; Bucks; Chester
+wcta,Westmoreland County Transit Authority,30044,ok,2026-12-15,1008,0,0,1008,343,0,0,343,0,0,0,0,no,2027-12-31,Westmoreland; Allegheny; Armstrong; Indiana

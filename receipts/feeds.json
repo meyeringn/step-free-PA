@@ -1,4 +1,321 @@
 {
- "checked": null,
- "feeds": {}
+ "checked": "2026-12-15",
+ "userAgent": "step-free-pa/1.0.0 (+https://github.com/meyeringn/step-free-PA)",
+ "feeds": {
+  "amtran/bus": {
+   "url": "https://amtran.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 537022,
+   "sha256": "ce30d2d88619b2fd154eb84438577726c22356e4cc0b4dd786acd0e38f5ed536",
+   "ok": true
+  },
+  "ata/bus": {
+   "url": "https://rideata.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 740027,
+   "sha256": "75cdd7d3fadf589f0331c474e1546fcc44fb89b1b7f9f6824ee84d40622dd961",
+   "ok": true
+  },
+  "bcta/bus": {
+   "url": "https://bcta.rideralerts.com/infopoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 292687,
+   "sha256": "ff1e8ee94d6925313f6a9f552292122217db9ff9b3f11e0d943051755803f7e2",
+   "ok": true
+  },
+  "barta/bus": {
+   "url": "https://busfinder.bartabus.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 1054061,
+   "sha256": "610f824969b23735f7072e8f00e7fefccf907d5590485b166acb1d164ce9667f",
+   "ok": true
+  },
+  "butler/bus": {
+   "url": "https://butlerivl.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 305165,
+   "sha256": "015c256f243909430ce9ef9cb7995923013f2c31777b02af3983659b22fe3543",
+   "ok": true
+  },
+  "camtran/bus": {
+   "url": "https://live.camtranbus.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 781635,
+   "sha256": "8b88d6d4aa66810a131dda2f5731ce747fa7bcf1063094b8a8e4a1fda4bd584a",
+   "ok": true
+  },
+  "camtran/inclined-plane": {
+   "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13064/_IP_GTFS.zip",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 3793,
+   "sha256": "82ae0c684a8da51ee6069491cb56541f2ced15fd6e4f71bb5285cc96eb079837",
+   "ok": true
+  },
+  "capital-area/bus": {
+   "url": "https://cat.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 1542413,
+   "sha256": "51a0cc4e83dcb789a855fb1cf3db77dd269d76111156dc55c6f75648f6eae4e9",
+   "ok": true
+  },
+  "cata-centre/bus": {
+   "url": "https://catabus.com/wp-content/uploads/google_transit.zip",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 1229491,
+   "sha256": "a5515e95b045054a661fb41471acb4a59386cf03a4dbc51ee36a3aa013ed22c8",
+   "ok": true
+  },
+  "colts/bus": {
+   "url": "https://coltsivl.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 1175815,
+   "sha256": "ff5abcf56299699aa55fe42141bdcdd253d89533a52ae3c388eaac566b30ef91",
+   "ok": true
+  },
+  "cata-crawford/bus": {
+   "url": "https://catabus.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 426755,
+   "sha256": "168d691ad3dddb2adbd69fd73b8ed312b041c7961e1ba73fc27703c40ac72771",
+   "ok": true
+  },
+  "best/bus": {
+   "url": "https://best.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 916959,
+   "sha256": "ef7bdb947bd8b90694513c6a22272fd5336029c3496c240a2df76fb0491e655e",
+   "ok": true
+  },
+  "emta/bus": {
+   "url": "https://emta.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 1846112,
+   "sha256": "3490990226ce70dca57c7b5b0ee7b15a9611bddd2b396da9bd7811a726662823",
+   "ok": true
+  },
+  "fact/bus": {
+   "url": "https://fact.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 676816,
+   "sha256": "198e0b64cbd028a2455d48411d29a07c4de8b5c75cf32b8d8d599ed99d0e9474",
+   "ok": true
+  },
+  "freedom/bus": {
+   "url": "https://freedom.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 510558,
+   "sha256": "50e270437074c230dec9f52e8e9fdd9d8792e08d1d1d4e632e0e58f9fdc7e064",
+   "ok": true
+  },
+  "hazleton/bus": {
+   "url": "https://realtimehpts.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 222642,
+   "sha256": "d3dd707eba26b74ce09e5a38679edfa7fbf49175e0d9b79483a9513b548899c1",
+   "ok": true
+  },
+  "indigo/bus": {
+   "url": "https://indigobus.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 475431,
+   "sha256": "0251b880db285ba4636d5cc840183281f1db5836f55436a6256a412bde5f3964",
+   "ok": true
+  },
+  "lebanon/bus": {
+   "url": "https://realtime.lebanontransit.org/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 510178,
+   "sha256": "97cacddf6f931beeba8ef4c50913d6fede8f884599260d9fa7218ecdff307e1a",
+   "ok": true
+  },
+  "lanta/bus": {
+   "url": "https://realtimelanta.availtec.com/InfoPoint/GTFS-Zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 3411739,
+   "sha256": "d5adca342db34402370121d91da4977fda2711bdb8244d5120f7f656e5639e1c",
+   "ok": true
+  },
+  "lats/bus": {
+   "url": "https://lats.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 90063,
+   "sha256": "4a8fc6d396acc0468ecdf4d0f6a61398341af0bb5103869a345223ca6c35f1ca",
+   "ok": true
+  },
+  "lcta/bus": {
+   "url": "https://realtimelctabus.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 407424,
+   "sha256": "4f00b547f2d02d80563a796d75048090aff6433570b45c44a961ad5c86e29e5a",
+   "ok": true
+  },
+  "mid-county/bus": {
+   "url": "https://tact.rideralerts.com/infopoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 96874,
+   "sha256": "026afda5d9e7b8d05d4b27b73be305d51865adcb5f8210fa5d68e1101c829497",
+   "ok": true
+  },
+  "mmvta/bus": {
+   "url": "https://mmvta.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 747779,
+   "sha256": "b3a0abebab20ec2426108d8d44ad800375d69baf8b7180e00c62a0718c9e88e4",
+   "ok": true
+  },
+  "mcta/bus": {
+   "url": "https://ponytracker.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 301940,
+   "sha256": "b90cb5b1ebc207304736f789cdfd3e4cc43e4c0fb27fb6ee45429909ad35992f",
+   "ok": true
+  },
+  "new-castle/bus": {
+   "url": "https://ncata.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 629351,
+   "sha256": "95dfa582c9121cf210208e29de51d3b098b1f101f9872d977d57fc36a4e70339",
+   "ok": true
+  },
+  "prt/all": {
+   "url": "https://www.rideprt.org/developerresources/GTFS.zip",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 19758359,
+   "sha256": "6a1c9df298b1e8ccf3ec56eadad5bafe1b7df96229281e194ef0999b56f629d0",
+   "ok": true
+  },
+  "part/bus": {
+   "url": "https://part.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 65887,
+   "sha256": "6470305deaf431b01cfe863a99828f583763cf743817217988002a6fb0ccf2c4",
+   "ok": true
+  },
+  "rabbittransit/bus": {
+   "url": "https://realtime.rabbittransit.org/InfoPoint/GTFS-Zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 1523534,
+   "sha256": "edc6663191ee11b2084001dee0bb2db73a1770ddb85227705a3421740998af5d",
+   "ok": true
+  },
+  "rrta/bus": {
+   "url": "https://busfinder.redrosetransit.com/Infopoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 1334957,
+   "sha256": "3527f1c8ec26959698a6115fe71c5962a1acaf61c5f6fdf62a8b9d226c7c4fb4",
+   "ok": true
+  },
+  "rvta/bus": {
+   "url": "https://my.ridervt.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 2502345,
+   "sha256": "d784300339133c80b9e4e6883a801227ed3b3ca59e6dd49f857b4b4fcb7291f2",
+   "ok": true
+  },
+  "sts/bus": {
+   "url": "https://sts.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 501176,
+   "sha256": "6f2bf2d12469e987c24709132782a43262da29ccf53e8ead222d277021306d7f",
+   "ok": true
+  },
+  "svss/bus": {
+   "url": "https://svss.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 128696,
+   "sha256": "639a4ee8ba3dcd6e4cb2c4467d55c7f029184719f6119afa6d3ca0c0f877416d",
+   "ok": true
+  },
+  "septa/bus": {
+   "url": "https://github.com/septadev/GTFS/releases/latest/download/gtfs_public.zip",
+   "inner": "google_bus.zip",
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 26479721,
+   "sha256": "b2733d776a03e027ac13b7cee01b578326a0e7f3b9ed1fb333b821c47b4cf078",
+   "ok": true
+  },
+  "septa/rail": {
+   "url": "https://github.com/septadev/GTFS/releases/latest/download/gtfs_public.zip",
+   "inner": "google_rail.zip",
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 26479721,
+   "sha256": "b2733d776a03e027ac13b7cee01b578326a0e7f3b9ed1fb333b821c47b4cf078",
+   "ok": true
+  },
+  "wcta/bus": {
+   "url": "https://wcta.rideralerts.com/InfoPoint/gtfs-zip.ashx",
+   "inner": null,
+   "checked": "2026-12-15",
+   "status": 200,
+   "bytes": 1037989,
+   "sha256": "cef4eb615c2bee7d5e4cb2966d022287db44197f43f116a0781d7c67e46413b8",
+   "ok": true
+  }
+ }
 }

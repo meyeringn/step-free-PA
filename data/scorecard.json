@@ -1,4 +1,3193 @@
 {
- "checked": null,
- "agencies": []
+ "checked": "2026-12-15",
+ "version": "1.0.0",
+ "scope": "Pennsylvania public transit agencies that report to the National Transit Database and publish a GTFS Schedule feed",
+ "agencies": [
+  {
+   "id": "amtran",
+   "name": "Altoona Metro Transit",
+   "ntd": "30011",
+   "website": "https://www.amtran.org/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 502,
+     "yes": 0,
+     "no": 0,
+     "unknown": 502,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 2268,
+     "yes": 0,
+     "no": 0,
+     "unknown": 2268,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-11-16",
+     "last": "2027-01-30",
+     "feedEnd": "2027-01-30"
+    }
+   },
+   "counties": {
+    "42013": {
+     "name": "Blair",
+     "stops": 502
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 502,
+      "yes": 0,
+      "no": 0,
+      "unknown": 502,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 2268,
+      "yes": 0,
+      "no": 0,
+      "unknown": 2268,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-16",
+      "last": "2027-01-30",
+      "feedEnd": "2027-01-30"
+     }
+    }
+   }
+  },
+  {
+   "id": "ata",
+   "name": "Area Transit Authority",
+   "ntd": "30196",
+   "website": "http://rideata.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 204,
+     "yes": 0,
+     "no": 0,
+     "unknown": 204,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 1395,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1395,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-11-06",
+     "last": "2027-02-28",
+     "feedEnd": "2027-02-28"
+    }
+   },
+   "counties": {
+    "42023": {
+     "name": "Cameron",
+     "stops": 6
+    },
+    "42031": {
+     "name": "Clarion",
+     "stops": 12
+    },
+    "42033": {
+     "name": "Clearfield",
+     "stops": 69
+    },
+    "42047": {
+     "name": "Elk",
+     "stops": 33
+    },
+    "42065": {
+     "name": "Jefferson",
+     "stops": 39
+    },
+    "42083": {
+     "name": "McKean",
+     "stops": 45
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 204,
+      "yes": 0,
+      "no": 0,
+      "unknown": 204,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 1395,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1395,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-06",
+      "last": "2027-02-28",
+      "feedEnd": "2027-02-28"
+     }
+    }
+   }
+  },
+  {
+   "id": "bcta",
+   "name": "Beaver County Transit Authority",
+   "ntd": "30023",
+   "website": null,
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 241,
+     "yes": 0,
+     "no": 0,
+     "unknown": 241,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 257,
+     "yes": 0,
+     "no": 0,
+     "unknown": 257,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-07-13",
+     "last": "2026-12-31",
+     "feedEnd": "2026-12-31"
+    }
+   },
+   "counties": {
+    "42003": {
+     "name": "Allegheny",
+     "stops": 29
+    },
+    "42007": {
+     "name": "Beaver",
+     "stops": 212
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 241,
+      "yes": 0,
+      "no": 0,
+      "unknown": 241,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 257,
+      "yes": 0,
+      "no": 0,
+      "unknown": 257,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-07-13",
+      "last": "2026-12-31",
+      "feedEnd": "2026-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "barta",
+   "name": "Berks Area Regional Transportation Authority",
+   "ntd": "30024",
+   "website": "https://www.bartabus.com",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 904,
+     "yes": 0,
+     "no": 0,
+     "unknown": 904,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 2578,
+     "yes": 0,
+     "no": 0,
+     "unknown": 2578,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-07-11",
+     "last": "2027-01-03",
+     "feedEnd": "2027-01-03"
+    }
+   },
+   "counties": {
+    "42011": {
+     "name": "Berks",
+     "stops": 904
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 904,
+      "yes": 0,
+      "no": 0,
+      "unknown": 904,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 2578,
+      "yes": 0,
+      "no": 0,
+      "unknown": 2578,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-07-11",
+      "last": "2027-01-03",
+      "feedEnd": "2027-01-03"
+     }
+    }
+   }
+  },
+  {
+   "id": "butler",
+   "name": "Butler Transit Authority",
+   "ntd": "30141",
+   "website": "https://www.butlertransitauthority.com",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 204,
+     "yes": 0,
+     "no": 0,
+     "unknown": 204,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 98,
+     "yes": 0,
+     "no": 0,
+     "unknown": 98,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-05-19",
+     "last": "2027-12-31",
+     "feedEnd": "2027-12-31"
+    }
+   },
+   "counties": {
+    "42003": {
+     "name": "Allegheny",
+     "stops": 9
+    },
+    "42019": {
+     "name": "Butler",
+     "stops": 195
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 204,
+      "yes": 0,
+      "no": 0,
+      "unknown": 204,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 98,
+      "yes": 0,
+      "no": 0,
+      "unknown": 98,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-05-19",
+      "last": "2027-12-31",
+      "feedEnd": "2027-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "camtran",
+   "name": "Cambria County Transit Authority",
+   "ntd": "30012",
+   "website": "https://www.camtranbus.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    },
+    {
+     "id": "inclined-plane",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 585,
+     "yes": 0,
+     "no": 0,
+     "unknown": 585,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 1059,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1059,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2024-06-18",
+     "last": "2028-06-30",
+     "feedEnd": "2029-01-31"
+    }
+   },
+   "counties": {
+    "42013": {
+     "name": "Blair",
+     "stops": 3
+    },
+    "42021": {
+     "name": "Cambria",
+     "stops": 566
+    },
+    "42111": {
+     "name": "Somerset",
+     "stops": 16
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 583,
+      "yes": 0,
+      "no": 0,
+      "unknown": 583,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 985,
+      "yes": 0,
+      "no": 0,
+      "unknown": 985,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-06",
+      "last": "2029-01-31",
+      "feedEnd": "2029-01-31"
+     }
+    },
+    "inclined-plane": {
+     "stops": {
+      "total": 2,
+      "yes": 0,
+      "no": 0,
+      "unknown": 2,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 74,
+      "yes": 0,
+      "no": 0,
+      "unknown": 74,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2024-06-18",
+      "last": "2028-06-30",
+      "feedEnd": "2028-06-30"
+     }
+    }
+   }
+  },
+  {
+   "id": "capital-area",
+   "name": "Capital Area Transit",
+   "ntd": "30014",
+   "website": "https://www.cattransit.com",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 1394,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1394,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 1445,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1445,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-09-21",
+     "last": "2026-12-31",
+     "feedEnd": "2026-12-31"
+    }
+   },
+   "counties": {
+    "42041": {
+     "name": "Cumberland",
+     "stops": 437
+    },
+    "42043": {
+     "name": "Dauphin",
+     "stops": 941
+    },
+    "42055": {
+     "name": "Franklin",
+     "stops": 1
+    },
+    "42133": {
+     "name": "York",
+     "stops": 15
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 1394,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1394,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 1445,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1445,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-09-21",
+      "last": "2026-12-31",
+      "feedEnd": "2026-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "cata-centre",
+   "name": "Centre County Transit Authority",
+   "ntd": "30054",
+   "website": "https://www.catabus.com",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 321,
+     "yes": 0,
+     "no": 0,
+     "unknown": 321,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 7870,
+     "yes": 0,
+     "no": 0,
+     "unknown": 7870,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-14",
+     "last": "2027-05-09",
+     "feedEnd": "2027-05-09"
+    }
+   },
+   "counties": {
+    "42027": {
+     "name": "Centre",
+     "stops": 321
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 321,
+      "yes": 0,
+      "no": 0,
+      "unknown": 321,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 7870,
+      "yes": 0,
+      "no": 0,
+      "unknown": 7870,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-14",
+      "last": "2027-05-09",
+      "feedEnd": "2027-05-09"
+     }
+    }
+   }
+  },
+  {
+   "id": "colts",
+   "name": "County of Lackawanna Transit System",
+   "ntd": "30025",
+   "website": "https://coltsbus.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 1424,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1424,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 681,
+     "yes": 0,
+     "no": 0,
+     "unknown": 681,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-11-18",
+     "last": "2026-12-31",
+     "feedEnd": "2026-12-31"
+    }
+   },
+   "counties": {
+    "42069": {
+     "name": "Lackawanna",
+     "stops": 1360
+    },
+    "42079": {
+     "name": "Luzerne",
+     "stops": 64
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 1424,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1424,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 681,
+      "yes": 0,
+      "no": 0,
+      "unknown": 681,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-18",
+      "last": "2026-12-31",
+      "feedEnd": "2026-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "cata-crawford",
+   "name": "Crawford Area Transportation Authority",
+   "ntd": "30185",
+   "website": "https://catabus.org",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 277,
+     "yes": 0,
+     "no": 0,
+     "unknown": 277,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 989,
+     "yes": 0,
+     "no": 0,
+     "unknown": 989,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-10",
+     "last": "2030-12-14",
+     "feedEnd": "2030-12-14"
+    }
+   },
+   "counties": {
+    "42039": {
+     "name": "Crawford",
+     "stops": 201
+    },
+    "42121": {
+     "name": "Venango",
+     "stops": 76
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 277,
+      "yes": 0,
+      "no": 0,
+      "unknown": 277,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 989,
+      "yes": 0,
+      "no": 0,
+      "unknown": 989,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-10",
+      "last": "2030-12-14",
+      "feedEnd": "2030-12-14"
+     }
+    }
+   }
+  },
+  {
+   "id": "best",
+   "name": "Endless Mountains Transportation Authority",
+   "ntd": "30170",
+   "website": "https://gobesttransit.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 144,
+     "yes": 0,
+     "no": 0,
+     "unknown": 144,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 560,
+     "yes": 0,
+     "no": 0,
+     "unknown": 560,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-02-17",
+     "last": "2026-12-31",
+     "feedEnd": "2026-12-31"
+    }
+   },
+   "counties": {
+    "42015": {
+     "name": "Bradford",
+     "stops": 68
+    },
+    "42113": {
+     "name": "Sullivan",
+     "stops": 12
+    },
+    "42117": {
+     "name": "Tioga",
+     "stops": 63
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 144,
+      "yes": 0,
+      "no": 0,
+      "unknown": 144,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 560,
+      "yes": 0,
+      "no": 0,
+      "unknown": 560,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-02-17",
+      "last": "2026-12-31",
+      "feedEnd": "2026-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "emta",
+   "name": "Erie Metropolitan Transit Authority",
+   "ntd": "30013",
+   "website": "http://www.ride-the-e.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 1297,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1297,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 2365,
+     "yes": 0,
+     "no": 0,
+     "unknown": 2365,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-10-16",
+     "last": "2027-02-13",
+     "feedEnd": "2027-02-13"
+    }
+   },
+   "counties": {
+    "42049": {
+     "name": "Erie",
+     "stops": 1295
+    },
+    "42123": {
+     "name": "Warren",
+     "stops": 2
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 1297,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1297,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 2365,
+      "yes": 0,
+      "no": 0,
+      "unknown": 2365,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-10-16",
+      "last": "2027-02-13",
+      "feedEnd": "2027-02-13"
+     }
+    }
+   }
+  },
+  {
+   "id": "fact",
+   "name": "Fayette Area Coordinated Transportation",
+   "ntd": "30087",
+   "website": "https://www.factbus.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 156,
+     "yes": 0,
+     "no": 0,
+     "unknown": 156,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 154,
+     "yes": 0,
+     "no": 0,
+     "unknown": 154,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-07-21",
+     "last": "2027-01-31",
+     "feedEnd": "2027-01-31"
+    }
+   },
+   "counties": {
+    "42003": {
+     "name": "Allegheny",
+     "stops": 9
+    },
+    "42051": {
+     "name": "Fayette",
+     "stops": 143
+    },
+    "42125": {
+     "name": "Washington",
+     "stops": 2
+    },
+    "42129": {
+     "name": "Westmoreland",
+     "stops": 2
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 156,
+      "yes": 0,
+      "no": 0,
+      "unknown": 156,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 154,
+      "yes": 0,
+      "no": 0,
+      "unknown": 154,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-07-21",
+      "last": "2027-01-31",
+      "feedEnd": "2027-01-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "freedom",
+   "name": "Freedom Transit",
+   "ntd": "30111",
+   "website": null,
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 139,
+     "yes": 0,
+     "no": 0,
+     "unknown": 139,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 99,
+     "yes": 0,
+     "no": 0,
+     "unknown": 99,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-03-02",
+     "last": "2026-12-31",
+     "feedEnd": "2026-12-31"
+    }
+   },
+   "counties": {
+    "42003": {
+     "name": "Allegheny",
+     "stops": 11
+    },
+    "42125": {
+     "name": "Washington",
+     "stops": 128
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 139,
+      "yes": 0,
+      "no": 0,
+      "unknown": 139,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 99,
+      "yes": 0,
+      "no": 0,
+      "unknown": 99,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-03-02",
+      "last": "2026-12-31",
+      "feedEnd": "2026-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "hazleton",
+   "name": "Hazleton Public Transit",
+   "ntd": "30093",
+   "website": "https://www.ridehpt.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 106,
+     "yes": 0,
+     "no": 0,
+     "unknown": 106,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 352,
+     "yes": 0,
+     "no": 0,
+     "unknown": 352,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-02",
+     "last": "2027-12-31",
+     "feedEnd": "2027-12-31"
+    }
+   },
+   "counties": {
+    "42025": {
+     "name": "Carbon",
+     "stops": 16
+    },
+    "42079": {
+     "name": "Luzerne",
+     "stops": 87
+    },
+    "42107": {
+     "name": "Schuylkill",
+     "stops": 3
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 106,
+      "yes": 0,
+      "no": 0,
+      "unknown": 106,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 352,
+      "yes": 0,
+      "no": 0,
+      "unknown": 352,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-02",
+      "last": "2027-12-31",
+      "feedEnd": "2027-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "indigo",
+   "name": "Indiana County Transit Authority",
+   "ntd": "30177",
+   "website": "https://www.indigobus.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 292,
+     "yes": 0,
+     "no": 0,
+     "unknown": 292,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 1307,
+     "yes": 1307,
+     "no": 0,
+     "unknown": 0,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-09-03",
+     "last": "2027-06-30",
+     "feedEnd": "2027-06-30"
+    }
+   },
+   "counties": {
+    "42063": {
+     "name": "Indiana",
+     "stops": 284
+    },
+    "42065": {
+     "name": "Jefferson",
+     "stops": 3
+    },
+    "42129": {
+     "name": "Westmoreland",
+     "stops": 5
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 292,
+      "yes": 0,
+      "no": 0,
+      "unknown": 292,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 1307,
+      "yes": 1307,
+      "no": 0,
+      "unknown": 0,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-09-03",
+      "last": "2027-06-30",
+      "feedEnd": "2027-06-30"
+     }
+    }
+   }
+  },
+  {
+   "id": "lebanon",
+   "name": "Lebanon Transit",
+   "ntd": "30095",
+   "website": "https://lebanontransit.org/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 158,
+     "yes": 0,
+     "no": 0,
+     "unknown": 158,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 212,
+     "yes": 0,
+     "no": 0,
+     "unknown": 212,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-11-05",
+     "last": "2028-12-30",
+     "feedEnd": "2028-12-30"
+    }
+   },
+   "counties": {
+    "42011": {
+     "name": "Berks",
+     "stops": 2
+    },
+    "42043": {
+     "name": "Dauphin",
+     "stops": 14
+    },
+    "42071": {
+     "name": "Lancaster",
+     "stops": 3
+    },
+    "42075": {
+     "name": "Lebanon",
+     "stops": 139
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 158,
+      "yes": 0,
+      "no": 0,
+      "unknown": 158,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 212,
+      "yes": 0,
+      "no": 0,
+      "unknown": 212,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-05",
+      "last": "2028-12-30",
+      "feedEnd": "2028-12-30"
+     }
+    }
+   }
+  },
+  {
+   "id": "lanta",
+   "name": "Lehigh and Northampton Transportation Authority",
+   "ntd": "30010",
+   "website": "https://www.lantabus.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 2165,
+     "yes": 0,
+     "no": 0,
+     "unknown": 2165,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 4659,
+     "yes": 0,
+     "no": 0,
+     "unknown": 4659,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-03",
+     "last": "2027-01-24",
+     "feedEnd": "2027-01-24"
+    }
+   },
+   "counties": {
+    "42025": {
+     "name": "Carbon",
+     "stops": 82
+    },
+    "42077": {
+     "name": "Lehigh",
+     "stops": 1229
+    },
+    "42095": {
+     "name": "Northampton",
+     "stops": 854
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 2165,
+      "yes": 0,
+      "no": 0,
+      "unknown": 2165,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 4659,
+      "yes": 0,
+      "no": 0,
+      "unknown": 4659,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-03",
+      "last": "2027-01-24",
+      "feedEnd": "2027-01-24"
+     }
+    }
+   }
+  },
+  {
+   "id": "lats",
+   "name": "Lower Anthracite Transit System",
+   "ntd": "30116",
+   "website": "https://www.loweranthracitetransit.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 71,
+     "yes": 0,
+     "no": 0,
+     "unknown": 71,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 43,
+     "yes": 0,
+     "no": 0,
+     "unknown": 43,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-02-17",
+     "last": "2027-01-30",
+     "feedEnd": "2027-01-30"
+    }
+   },
+   "counties": {
+    "42097": {
+     "name": "Northumberland",
+     "stops": 66
+    },
+    "42107": {
+     "name": "Schuylkill",
+     "stops": 1
+    },
+    "42109": {
+     "name": "Snyder",
+     "stops": 4
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 71,
+      "yes": 0,
+      "no": 0,
+      "unknown": 71,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 43,
+      "yes": 0,
+      "no": 0,
+      "unknown": 43,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-02-17",
+      "last": "2027-01-30",
+      "feedEnd": "2027-01-30"
+     }
+    }
+   }
+  },
+  {
+   "id": "lcta",
+   "name": "Luzerne County Transportation Authority",
+   "ntd": "30015",
+   "website": "https://www.lctabus.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 687,
+     "yes": 0,
+     "no": 0,
+     "unknown": 687,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 788,
+     "yes": 788,
+     "no": 0,
+     "unknown": 0,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-09-08",
+     "last": "2030-12-14",
+     "feedEnd": "2030-12-14"
+    }
+   },
+   "counties": {
+    "42069": {
+     "name": "Lackawanna",
+     "stops": 12
+    },
+    "42079": {
+     "name": "Luzerne",
+     "stops": 675
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 687,
+      "yes": 0,
+      "no": 0,
+      "unknown": 687,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 788,
+      "yes": 788,
+      "no": 0,
+      "unknown": 0,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-09-08",
+      "last": "2030-12-14",
+      "feedEnd": "2030-12-14"
+     }
+    }
+   }
+  },
+  {
+   "id": "mid-county",
+   "name": "Mid-County Transit Authority",
+   "ntd": "30194",
+   "website": null,
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 35,
+     "yes": 0,
+     "no": 0,
+     "unknown": 35,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 123,
+     "yes": 0,
+     "no": 0,
+     "unknown": 123,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-11-05",
+     "last": "2027-12-31",
+     "feedEnd": "2027-12-31"
+    }
+   },
+   "counties": {
+    "42005": {
+     "name": "Armstrong",
+     "stops": 35
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 35,
+      "yes": 0,
+      "no": 0,
+      "unknown": 35,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 123,
+      "yes": 0,
+      "no": 0,
+      "unknown": 123,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-05",
+      "last": "2027-12-31",
+      "feedEnd": "2027-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "mmvta",
+   "name": "Mid Mon Valley Transit Authority",
+   "ntd": "30061",
+   "website": "https://mmvta.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 284,
+     "yes": 0,
+     "no": 0,
+     "unknown": 284,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 480,
+     "yes": 0,
+     "no": 0,
+     "unknown": 480,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-14",
+     "last": "2027-01-17",
+     "feedEnd": "2027-01-17"
+    }
+   },
+   "counties": {
+    "42003": {
+     "name": "Allegheny",
+     "stops": 63
+    },
+    "42051": {
+     "name": "Fayette",
+     "stops": 12
+    },
+    "42125": {
+     "name": "Washington",
+     "stops": 156
+    },
+    "42129": {
+     "name": "Westmoreland",
+     "stops": 53
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 284,
+      "yes": 0,
+      "no": 0,
+      "unknown": 284,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 480,
+      "yes": 0,
+      "no": 0,
+      "unknown": 480,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-14",
+      "last": "2027-01-17",
+      "feedEnd": "2027-01-17"
+     }
+    }
+   }
+  },
+  {
+   "id": "mcta",
+   "name": "Monroe County Transit Authority",
+   "ntd": "30137",
+   "website": "https://www.gomcta.com",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 218,
+     "yes": 218,
+     "no": 0,
+     "unknown": 0,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 418,
+     "yes": 418,
+     "no": 0,
+     "unknown": 0,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-07",
+     "last": "2027-04-03",
+     "feedEnd": "2027-04-03"
+    }
+   },
+   "counties": {
+    "42089": {
+     "name": "Monroe",
+     "stops": 217
+    },
+    "42103": {
+     "name": "Pike",
+     "stops": 1
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 218,
+      "yes": 218,
+      "no": 0,
+      "unknown": 0,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 418,
+      "yes": 418,
+      "no": 0,
+      "unknown": 0,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-07",
+      "last": "2027-04-03",
+      "feedEnd": "2027-04-03"
+     }
+    }
+   }
+  },
+  {
+   "id": "new-castle",
+   "name": "New Castle Area Transit Authority",
+   "ntd": "30151",
+   "website": "https://newcastletransit.org/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 127,
+     "yes": 0,
+     "no": 0,
+     "unknown": 127,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 1501,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1501,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-02",
+     "last": "2027-12-30",
+     "feedEnd": "2027-12-30"
+    }
+   },
+   "counties": {
+    "42003": {
+     "name": "Allegheny",
+     "stops": 2
+    },
+    "42007": {
+     "name": "Beaver",
+     "stops": 2
+    },
+    "42019": {
+     "name": "Butler",
+     "stops": 7
+    },
+    "42073": {
+     "name": "Lawrence",
+     "stops": 112
+    },
+    "42085": {
+     "name": "Mercer",
+     "stops": 4
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 127,
+      "yes": 0,
+      "no": 0,
+      "unknown": 127,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 1501,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1501,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-02",
+      "last": "2027-12-30",
+      "feedEnd": "2027-12-30"
+     }
+    }
+   }
+  },
+  {
+   "id": "prt",
+   "name": "Pittsburgh Regional Transit",
+   "ntd": "30022",
+   "website": "https://www.rideprt.org/",
+   "feeds": [
+    {
+     "id": "all",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 6354,
+     "yes": 0,
+     "no": 0,
+     "unknown": 6354,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 15853,
+     "yes": 15853,
+     "no": 0,
+     "unknown": 0,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-10-18",
+     "last": "2027-02-20",
+     "feedEnd": "2027-02-20"
+    }
+   },
+   "counties": {
+    "42003": {
+     "name": "Allegheny",
+     "stops": 6327
+    },
+    "42007": {
+     "name": "Beaver",
+     "stops": 15
+    },
+    "42129": {
+     "name": "Westmoreland",
+     "stops": 12
+    }
+   },
+   "feedScores": {
+    "all": {
+     "stops": {
+      "total": 6354,
+      "yes": 0,
+      "no": 0,
+      "unknown": 6354,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 15853,
+      "yes": 15853,
+      "no": 0,
+      "unknown": 0,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-10-18",
+      "last": "2027-02-20",
+      "feedEnd": "2027-02-20"
+     }
+    }
+   }
+  },
+  {
+   "id": "part",
+   "name": "Pottstown Area Rapid Transit",
+   "ntd": "30077",
+   "website": "https://pottstownarearapidtransit.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 49,
+     "yes": 0,
+     "no": 0,
+     "unknown": 49,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 214,
+     "yes": 0,
+     "no": 0,
+     "unknown": 214,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-11-25",
+     "last": "2026-12-31",
+     "feedEnd": "2026-12-31"
+    }
+   },
+   "counties": {
+    "42029": {
+     "name": "Chester",
+     "stops": 1
+    },
+    "42091": {
+     "name": "Montgomery",
+     "stops": 48
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 49,
+      "yes": 0,
+      "no": 0,
+      "unknown": 49,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 214,
+      "yes": 0,
+      "no": 0,
+      "unknown": 214,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-25",
+      "last": "2026-12-31",
+      "feedEnd": "2026-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "rabbittransit",
+   "name": "rabbittransit",
+   "ntd": "30027",
+   "website": "https://www.rabbittransit.org",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 718,
+     "yes": 0,
+     "no": 0,
+     "unknown": 718,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 3172,
+     "yes": 0,
+     "no": 0,
+     "unknown": 3172,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-06",
+     "last": "2027-05-31",
+     "feedEnd": "2027-05-31"
+    }
+   },
+   "counties": {
+    "42001": {
+     "name": "Adams",
+     "stops": 84
+    },
+    "42041": {
+     "name": "Cumberland",
+     "stops": 1
+    },
+    "42043": {
+     "name": "Dauphin",
+     "stops": 7
+    },
+    "42071": {
+     "name": "Lancaster",
+     "stops": 3
+    },
+    "42133": {
+     "name": "York",
+     "stops": 600
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 718,
+      "yes": 0,
+      "no": 0,
+      "unknown": 718,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 3172,
+      "yes": 0,
+      "no": 0,
+      "unknown": 3172,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-06",
+      "last": "2027-05-31",
+      "feedEnd": "2027-05-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "rrta",
+   "name": "Red Rose Transit Authority",
+   "ntd": "30018",
+   "website": "https://www.redrosetransit.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 1270,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1270,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 2135,
+     "yes": 0,
+     "no": 0,
+     "unknown": 2135,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-11-03",
+     "last": "2027-01-03",
+     "feedEnd": "2027-01-03"
+    }
+   },
+   "counties": {
+    "42071": {
+     "name": "Lancaster",
+     "stops": 1270
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 1270,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1270,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 2135,
+      "yes": 0,
+      "no": 0,
+      "unknown": 2135,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-03",
+      "last": "2027-01-03",
+      "feedEnd": "2027-01-03"
+     }
+    }
+   }
+  },
+  {
+   "id": "rvta",
+   "name": "River Valley Transit Authority",
+   "ntd": "30026",
+   "website": "https://www.ridervt.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 1260,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1260,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 3636,
+     "yes": 0,
+     "no": 0,
+     "unknown": 3636,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-12-14",
+     "last": "2027-08-17",
+     "feedEnd": "2027-08-17"
+    }
+   },
+   "counties": {
+    "42081": {
+     "name": "Lycoming",
+     "stops": 1260
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 1260,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1260,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 3636,
+      "yes": 0,
+      "no": 0,
+      "unknown": 3636,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-12-14",
+      "last": "2027-08-17",
+      "feedEnd": "2027-08-17"
+     }
+    }
+   }
+  },
+  {
+   "id": "sts",
+   "name": "Schuylkill Transportation System",
+   "ntd": "30127",
+   "website": "https://go-sts.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 360,
+     "yes": 0,
+     "no": 0,
+     "unknown": 360,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 690,
+     "yes": 0,
+     "no": 0,
+     "unknown": 690,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-10-30",
+     "last": "2027-12-31",
+     "feedEnd": "2027-12-31"
+    }
+   },
+   "counties": {
+    "42107": {
+     "name": "Schuylkill",
+     "stops": 360
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 360,
+      "yes": 0,
+      "no": 0,
+      "unknown": 360,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 690,
+      "yes": 0,
+      "no": 0,
+      "unknown": 690,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-10-30",
+      "last": "2027-12-31",
+      "feedEnd": "2027-12-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "svss",
+   "name": "Shenango Valley Shuttle Service",
+   "ntd": "30055",
+   "website": "http://www.mcrcog.com/svss.php",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 160,
+     "yes": 0,
+     "no": 0,
+     "unknown": 160,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 91,
+     "yes": 0,
+     "no": 0,
+     "unknown": 91,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-10-16",
+     "last": "2027-12-24",
+     "feedEnd": "2027-12-24"
+    }
+   },
+   "counties": {
+    "42085": {
+     "name": "Mercer",
+     "stops": 155
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 160,
+      "yes": 0,
+      "no": 0,
+      "unknown": 160,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 91,
+      "yes": 0,
+      "no": 0,
+      "unknown": 91,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-10-16",
+      "last": "2027-12-24",
+      "feedEnd": "2027-12-24"
+     }
+    }
+   }
+  },
+  {
+   "id": "septa",
+   "name": "Southeastern Pennsylvania Transportation Authority",
+   "ntd": "30019",
+   "website": "https://www.septa.org/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    },
+    {
+     "id": "rail",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 13583,
+     "yes": 13122,
+     "no": 454,
+     "unknown": 7,
+     "inheritedFromStation": 5,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 46784,
+     "yes": 42266,
+     "no": 4518,
+     "unknown": 0,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 14,
+     "entrances": 46,
+     "pathways": {
+      "file": true,
+      "total": 857,
+      "elevators": 27,
+      "levels": true
+     }
+    },
+    "service": {
+     "first": "2026-11-22",
+     "last": "2027-02-20",
+     "feedEnd": "2027-02-20"
+    }
+   },
+   "counties": {
+    "42017": {
+     "name": "Bucks",
+     "stops": 909
+    },
+    "42029": {
+     "name": "Chester",
+     "stops": 612
+    },
+    "42045": {
+     "name": "Delaware",
+     "stops": 2143
+    },
+    "42091": {
+     "name": "Montgomery",
+     "stops": 1955
+    },
+    "42101": {
+     "name": "Philadelphia",
+     "stops": 7943
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 13427,
+      "yes": 13045,
+      "no": 375,
+      "unknown": 7,
+      "inheritedFromStation": 5,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 45439,
+      "yes": 40921,
+      "no": 4518,
+      "unknown": 0,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 14,
+      "entrances": 46,
+      "pathways": {
+       "file": true,
+       "total": 857,
+       "elevators": 27,
+       "levels": true
+      }
+     },
+     "service": {
+      "first": "2026-11-22",
+      "last": "2027-02-20",
+      "feedEnd": "2027-02-20"
+     }
+    },
+    "rail": {
+     "stops": {
+      "total": 156,
+      "yes": 77,
+      "no": 79,
+      "unknown": 0,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 1345,
+      "yes": 1345,
+      "no": 0,
+      "unknown": 0,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-22",
+      "last": "2027-02-20",
+      "feedEnd": "2027-02-20"
+     }
+    }
+   }
+  },
+  {
+   "id": "wcta",
+   "name": "Westmoreland County Transit Authority",
+   "ntd": "30044",
+   "website": "https://www.westmorelandtransit.com/",
+   "feeds": [
+    {
+     "id": "bus",
+     "ok": true,
+     "error": null
+    }
+   ],
+   "status": "ok",
+   "lastGood": "2026-12-15",
+   "score": {
+    "stops": {
+     "total": 1008,
+     "yes": 0,
+     "no": 0,
+     "unknown": 1008,
+     "inheritedFromStation": 0,
+     "fieldPresent": true
+    },
+    "trips": {
+     "total": 343,
+     "yes": 0,
+     "no": 0,
+     "unknown": 343,
+     "fieldPresent": true
+    },
+    "stations": {
+     "total": 0,
+     "entrances": 0,
+     "pathways": {
+      "file": false,
+      "total": 0,
+      "elevators": 0,
+      "levels": false
+     }
+    },
+    "service": {
+     "first": "2026-11-24",
+     "last": "2027-12-31",
+     "feedEnd": "2027-12-31"
+    }
+   },
+   "counties": {
+    "42003": {
+     "name": "Allegheny",
+     "stops": 83
+    },
+    "42005": {
+     "name": "Armstrong",
+     "stops": 24
+    },
+    "42021": {
+     "name": "Cambria",
+     "stops": 2
+    },
+    "42063": {
+     "name": "Indiana",
+     "stops": 8
+    },
+    "42129": {
+     "name": "Westmoreland",
+     "stops": 891
+    }
+   },
+   "feedScores": {
+    "bus": {
+     "stops": {
+      "total": 1008,
+      "yes": 0,
+      "no": 0,
+      "unknown": 1008,
+      "inheritedFromStation": 0,
+      "fieldPresent": true
+     },
+     "trips": {
+      "total": 343,
+      "yes": 0,
+      "no": 0,
+      "unknown": 343,
+      "fieldPresent": true
+     },
+     "stations": {
+      "total": 0,
+      "entrances": 0,
+      "pathways": {
+       "file": false,
+       "total": 0,
+       "elevators": 0,
+       "levels": false
+      }
+     },
+     "service": {
+      "first": "2026-11-24",
+      "last": "2027-12-31",
+      "feedEnd": "2027-12-31"
+     }
+    }
+   }
+  }
+ ],
+ "summary": {
+  "agencies": 33,
+  "scored": 33,
+  "notReached": 0,
+  "stale": 0,
+  "stopsTotal": 36697,
+  "stopsWithInfo": 13794,
+  "stopsAllInfo": 1,
+  "stopsNoInfo": 31,
+  "tripsTotal": 104619,
+  "tripsWithInfo": 65150,
+  "tripsAllInfo": 5,
+  "tripsNoInfo": 28,
+  "withStations": 1,
+  "withPathways": 1,
+  "expired": 0
+ }
 }
