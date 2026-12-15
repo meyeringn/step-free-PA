@@ -17,8 +17,8 @@
 
   var DATA = {
     version: '1.0.0',
-    siteUrl: 'https://meyeringn.github.io/step-free-pa/',
-    repoUrl: 'https://github.com/meyeringn/step-free-pa',
+    siteUrl: 'https://meyeringn.github.io/step-free-PA/',
+    repoUrl: 'https://github.com/meyeringn/step-free-PA',
     // The date this list of agencies and feed addresses was last checked
     // against Transitland Atlas.
     listVerified: '2026-12-15',

@@ -14,7 +14,7 @@ Step-Free PA is built for Disabled people first. Our target is **WCAG 2.2 Level 
 
 ## How it's tested
 
-- **Automated, on every change:** axe-core checks the page in English and Spanish, and a linked agency, against WCAG 2.0, 2.1 and 2.2 A and AA rules at phone (375px) and desktop (1280px) widths. Any failure blocks the change. [See the latest results](https://github.com/meyeringn/step-free-pa/actions/workflows/accessibility.yml).
+- **Automated, on every change:** axe-core checks the page in English and Spanish, and a linked agency, against WCAG 2.0, 2.1 and 2.2 A and AA rules at phone (375px) and desktop (1280px) widths. Any failure blocks the change. [See the latest results](https://github.com/meyeringn/step-free-PA/actions/workflows/accessibility.yml).
 - **Automated, on every change:** tests check the color pairs for contrast, that both languages have every string, and that the page uses no `alert()` or `innerHTML`.
 - **By hand, before release:** keyboard-only walkthrough, 200% zoom, 375px and 1280px widths, and the Spanish version.
 
@@ -30,4 +30,4 @@ Automated tools catch only some barriers. Disabled people still need to test, an
 
 ## Report a barrier
 
-[Open an access barrier report](https://github.com/meyeringn/step-free-pa/issues/new?template=access-barrier.yml), or email meyeringn@gmail.com with "Access barrier" in the subject. You don't need to know any technical words. Access barriers are fixed first.
+[Open an access barrier report](https://github.com/meyeringn/step-free-PA/issues/new?template=access-barrier.yml), or email meyeringn@gmail.com with "Access barrier" in the subject. You don't need to know any technical words. Access barriers are fixed first.

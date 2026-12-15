@@ -7,13 +7,22 @@ name: Weekly feed check
 # Opens an issue when a feed stops working or its schedule runs out.
 #
 # On a pull request that touches the pipeline or the feed list, it runs the
-# same check without committing and uploads the results, so the numbers can be
-# reviewed before they go live.
+# same check without committing, shows the results in the job summary and
+# uploads them, so the numbers can be reviewed before they go live. A push to
+# main that touches them runs the full check, so a merge publishes new numbers.
 
 on:
   schedule:
     - cron: "23 12 * * 1"
   workflow_dispatch:
+  # A change to the feed list or the pipeline on main refreshes the numbers right away.
+  # (Commits made by this workflow don't trigger it again.)
+  push:
+    branches: [main]
+    paths:
+      - "js/feeds.js"
+      - "scripts/**"
+      - "data/pa-counties.geojson"
   pull_request:
     paths:
       - "js/feeds.js"

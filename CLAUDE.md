@@ -28,7 +28,7 @@ Static GitHub Pages site that answers "Can you tell before you ride?" for Pennsy
 
 ## Workflow
 - Work on a branch and open a pull request. A push to `main` goes live on GitHub Pages.
-- The `feeds.yml` workflow commits new numbers to `main` every Monday; that's expected. On a PR that touches the pipeline it uploads a `feed-check` artifact instead. Read it before merging.
+- The `feeds.yml` workflow commits new numbers to `main` every Monday, and right after a merge that changes `js/feeds.js` or `scripts/`; that's expected. On a PR that touches them it runs without committing and puts the results in the job summary (and a `feed-check` artifact). Read them before merging.
 - Bump `version` in `js/feeds.js`, `package.json` and `CITATION.cff` together (`npm test` checks this), and add a `CHANGELOG.md` entry.
 - After UI changes: `npm test`, the axe check, and look at 375px and 1280px, keyboard only, at 200% zoom and in Spanish.
 - When the agency list changes, update `listVerified` in `js/feeds.js` and the "Feed list last verified" line in `README.md` (a test checks they match).

@@ -1,12 +1,12 @@
 # Step-Free PA
 
-[![Tests](https://github.com/meyeringn/step-free-pa/actions/workflows/tests.yml/badge.svg)](https://github.com/meyeringn/step-free-pa/actions/workflows/tests.yml) [![Accessibility check](https://github.com/meyeringn/step-free-pa/actions/workflows/accessibility.yml/badge.svg)](https://github.com/meyeringn/step-free-pa/actions/workflows/accessibility.yml) [![Weekly feed check](https://github.com/meyeringn/step-free-pa/actions/workflows/feeds.yml/badge.svg)](https://github.com/meyeringn/step-free-pa/actions/workflows/feeds.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/meyeringn/step-free-pa/badge)](https://scorecard.dev/viewer/?uri=github.com/meyeringn/step-free-pa)
+[![Tests](https://github.com/meyeringn/step-free-PA/actions/workflows/tests.yml/badge.svg)](https://github.com/meyeringn/step-free-PA/actions/workflows/tests.yml) [![Accessibility check](https://github.com/meyeringn/step-free-PA/actions/workflows/accessibility.yml/badge.svg)](https://github.com/meyeringn/step-free-PA/actions/workflows/accessibility.yml) [![Weekly feed check](https://github.com/meyeringn/step-free-PA/actions/workflows/feeds.yml/badge.svg)](https://github.com/meyeringn/step-free-PA/actions/workflows/feeds.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/meyeringn/step-free-PA/badge)](https://scorecard.dev/viewer/?uri=github.com/meyeringn/step-free-PA)
 
-[![Share card for Step-Free PA: the headline Can you tell before you ride? beside a gold transit line whose stops show question marks, leading to a gold keystone with a ramp symbol.](og-image.png)](https://meyeringn.github.io/step-free-pa/)
+[![Share card for Step-Free PA: the headline Can you tell before you ride? beside a gold transit line whose stops show question marks, leading to a gold keystone with a ramp symbol.](og-image.png)](https://meyeringn.github.io/step-free-PA/)
 
 **Can you tell before you ride?** A free, nonpartisan scorecard of how much accessibility information every Pennsylvania transit agency publishes for trip planning apps. Checked automatically every Monday.
 
-**Live scorecard:** https://meyeringn.github.io/step-free-pa/
+**Live scorecard:** https://meyeringn.github.io/step-free-PA/
 
 **Feed list last verified:** December 15, 2026 · **Numbers:** updated every Monday by the [weekly feed check](.github/workflows/feeds.yml)
 
@@ -56,11 +56,11 @@ js/scorecard-data.js   the same, for the page (so index.html works from disk)
 receipts/feeds.json    each download: HTTP status, size, SHA-256 fingerprint
 ```
 
-The [weekly feed check](.github/workflows/feeds.yml) runs every Monday. It commits only when something changed, so the git history of `data/` and `receipts/` is the record of what each feed said and when. When a feed stops working or a schedule runs out, it opens an issue for a person to look at. On a pull request that touches the pipeline, it runs the same check without committing and uploads the results for review.
+The [weekly feed check](.github/workflows/feeds.yml) runs every Monday. It commits only when something changed, so the git history of `data/` and `receipts/` is the record of what each feed said and when. When a feed stops working or a schedule runs out, it opens an issue for a person to look at. It also runs right after a merge that changes the feed list or the pipeline. On a pull request that touches them, it runs the same check without committing and shows the results in the job summary for review.
 
 ## Who's included
 
-Pennsylvania public transit agencies that report to the National Transit Database and publish a GTFS Schedule feed listed in [Transitland Atlas](https://github.com/transitland/transitland-atlas). Campus and hospital shuttles aren't included. Missing an agency, or a feed that moved? [Tell us](https://github.com/meyeringn/step-free-pa/issues/new?template=data-error.yml).
+Pennsylvania public transit agencies that report to the National Transit Database and publish a GTFS Schedule feed listed in [Transitland Atlas](https://github.com/transitland/transitland-atlas). Campus and hospital shuttles aren't included. Missing an agency, or a feed that moved? [Tell us](https://github.com/meyeringn/step-free-PA/issues/new?template=data-error.yml).
 
 ## For transit agencies
 

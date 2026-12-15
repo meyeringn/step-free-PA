@@ -9,8 +9,8 @@ type: software
 license: MIT
 version: 1.0.0
 date-released: "2026-12-15"
-url: "https://meyeringn.github.io/step-free-pa/"
-repository-code: "https://github.com/meyeringn/step-free-pa"
+url: "https://meyeringn.github.io/step-free-PA/"
+repository-code: "https://github.com/meyeringn/step-free-PA"
 keywords:
   - disability rights
   - accessibility

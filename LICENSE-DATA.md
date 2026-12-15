@@ -4,7 +4,7 @@ The Step-Free PA dataset (`data/scorecard.csv`, `data/scorecard.json`, `js/score
 
 You may share and adapt it for any purpose, including commercially, as long as you give credit. Suggested credit:
 
-> Step-Free PA by Nico Meyering, https://meyeringn.github.io/step-free-pa/ (CC BY 4.0), checked [date in the data].
+> Step-Free PA by Nico Meyering, https://meyeringn.github.io/step-free-PA/ (CC BY 4.0), checked [date in the data].
 
 Please also say if you changed the data.
 
