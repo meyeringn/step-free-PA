@@ -1,0 +1,13 @@
+{
+  "name": "step-free-pa",
+  "version": "1.0.0",
+  "description": "Step-Free PA: a weekly, nonpartisan check of how much accessibility information Pennsylvania's transit agencies publish in their GTFS feeds.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check-feeds": "node scripts/check-feeds.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}

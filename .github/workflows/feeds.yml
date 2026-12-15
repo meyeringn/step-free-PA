@@ -1,0 +1,73 @@
+name: Weekly feed check
+
+# Every Monday, downloads each agency's GTFS feed listed in js/feeds.js and
+# counts the accessibility answers (scripts/check-feeds.js, no dependencies).
+# Commits the new numbers only when something changed; the git history of
+# data/ and receipts/ is the record of what each feed said and when.
+# Opens an issue when a feed stops working or its schedule runs out.
+#
+# On a pull request that touches the pipeline or the feed list, it runs the
+# same check without committing and uploads the results, so the numbers can be
+# reviewed before they go live.
+
+on:
+  schedule:
+    - cron: "23 12 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "js/feeds.js"
+      - "js/core.js"
+      - "scripts/**"
+      - "data/pa-counties.geojson"
+      - ".github/workflows/feeds.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: feeds-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Download and check every feed
+        run: node scripts/check-feeds.js
+      - name: Run the tests on the new data
+        run: npm test
+      - name: Save the results for review (pull requests)
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: feed-check
+          path: |
+            data/scorecard.json
+            data/scorecard.csv
+            js/scorecard-data.js
+            receipts/
+            README.md
+      - name: Commit new numbers
+        if: github.event_name != 'pull_request'
+        run: |
+          if [ -n "$(git status --porcelain data js/scorecard-data.js receipts README.md)" ]; then
+            git config user.name "step-free-pa-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data js/scorecard-data.js receipts README.md
+            git commit -m "Weekly feed check: $(date -u +%Y-%m-%d)"
+            git push
+          fi
+      - name: Open an issue if a feed needs a person
+        if: github.event_name != 'pull_request' && hashFiles('receipts/changes.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Feed check needs a look ($(date -u +%Y-%m-%d))" --body-file receipts/changes.md

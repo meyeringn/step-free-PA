@@ -1,0 +1,12 @@
+# Keeps the GitHub Actions in .github/workflows up to date. Actions are pinned to exact
+# commits, and Dependabot updates the commit and its version comment together.
+# At most one grouped pull request a month.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns: ["*"]
