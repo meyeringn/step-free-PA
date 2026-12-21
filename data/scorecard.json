@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-21",
  "version": "1.0.0",
  "scope": "Pennsylvania public transit agencies that report to the National Transit Database and publish a GTFS Schedule feed",
  "agencies": [
@@ -16,7 +16,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 502,
@@ -103,7 +103,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 204,
@@ -114,10 +114,10 @@
      "fieldPresent": true
     },
     "trips": {
-     "total": 1395,
+     "total": 2557,
      "yes": 0,
      "no": 0,
-     "unknown": 1395,
+     "unknown": 2557,
      "fieldPresent": true
     },
     "stations": {
@@ -131,9 +131,9 @@
      }
     },
     "service": {
-     "first": "2026-11-06",
-     "last": "2027-02-28",
-     "feedEnd": "2027-02-28"
+     "first": "2026-12-21",
+     "last": "2027-12-31",
+     "feedEnd": "2027-12-31"
     }
    },
    "counties": {
@@ -173,10 +173,10 @@
       "fieldPresent": true
      },
      "trips": {
-      "total": 1395,
+      "total": 2557,
       "yes": 0,
       "no": 0,
-      "unknown": 1395,
+      "unknown": 2557,
       "fieldPresent": true
      },
      "stations": {
@@ -190,9 +190,9 @@
       }
      },
      "service": {
-      "first": "2026-11-06",
-      "last": "2027-02-28",
-      "feedEnd": "2027-02-28"
+      "first": "2026-12-21",
+      "last": "2027-12-31",
+      "feedEnd": "2027-12-31"
      }
     }
    }
@@ -210,7 +210,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 241,
@@ -221,10 +221,10 @@
      "fieldPresent": true
     },
     "trips": {
-     "total": 257,
+     "total": 190,
      "yes": 0,
      "no": 0,
-     "unknown": 257,
+     "unknown": 190,
      "fieldPresent": true
     },
     "stations": {
@@ -238,9 +238,9 @@
      }
     },
     "service": {
-     "first": "2026-07-13",
-     "last": "2026-12-31",
-     "feedEnd": "2026-12-31"
+     "first": "2026-12-18",
+     "last": "2027-02-27",
+     "feedEnd": "2027-02-27"
     }
    },
    "counties": {
@@ -264,10 +264,10 @@
       "fieldPresent": true
      },
      "trips": {
-      "total": 257,
+      "total": 190,
       "yes": 0,
       "no": 0,
-      "unknown": 257,
+      "unknown": 190,
       "fieldPresent": true
      },
      "stations": {
@@ -281,9 +281,9 @@
       }
      },
      "service": {
-      "first": "2026-07-13",
-      "last": "2026-12-31",
-      "feedEnd": "2026-12-31"
+      "first": "2026-12-18",
+      "last": "2027-02-27",
+      "feedEnd": "2027-02-27"
      }
     }
    }
@@ -301,7 +301,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 904,
@@ -388,7 +388,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 204,
@@ -484,7 +484,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 585,
@@ -559,7 +559,7 @@
       }
      },
      "service": {
-      "first": "2026-11-06",
+      "first": "2026-12-19",
       "last": "2029-01-31",
       "feedEnd": "2029-01-31"
      }
@@ -611,7 +611,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 1394,
@@ -710,7 +710,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 321,
@@ -797,7 +797,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 1424,
@@ -888,7 +888,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 277,
@@ -916,7 +916,7 @@
      }
     },
     "service": {
-     "first": "2026-12-10",
+     "first": "2026-12-17",
      "last": "2030-12-14",
      "feedEnd": "2030-12-14"
     }
@@ -959,7 +959,7 @@
       }
      },
      "service": {
-      "first": "2026-12-10",
+      "first": "2026-12-17",
       "last": "2030-12-14",
       "feedEnd": "2030-12-14"
      }
@@ -979,7 +979,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 144,
@@ -1074,7 +1074,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 1297,
@@ -1165,7 +1165,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 156,
@@ -1264,7 +1264,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 139,
@@ -1355,7 +1355,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 106,
@@ -1450,7 +1450,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 292,
@@ -1545,7 +1545,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 158,
@@ -1644,7 +1644,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 2165,
@@ -1739,7 +1739,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 71,
@@ -1834,7 +1834,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 687,
@@ -1925,7 +1925,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 35,
@@ -2012,7 +2012,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 284,
@@ -2111,7 +2111,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 218,
@@ -2202,7 +2202,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 127,
@@ -2305,7 +2305,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 6354,
@@ -2400,7 +2400,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 49,
@@ -2428,9 +2428,9 @@
      }
     },
     "service": {
-     "first": "2026-11-25",
-     "last": "2026-12-31",
-     "feedEnd": "2026-12-31"
+     "first": "2026-12-22",
+     "last": "2027-12-31",
+     "feedEnd": "2027-12-31"
     }
    },
    "counties": {
@@ -2471,9 +2471,9 @@
       }
      },
      "service": {
-      "first": "2026-11-25",
-      "last": "2026-12-31",
-      "feedEnd": "2026-12-31"
+      "first": "2026-12-22",
+      "last": "2027-12-31",
+      "feedEnd": "2027-12-31"
      }
     }
    }
@@ -2491,7 +2491,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 718,
@@ -2594,7 +2594,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 1270,
@@ -2622,9 +2622,9 @@
      }
     },
     "service": {
-     "first": "2026-11-03",
-     "last": "2027-01-03",
-     "feedEnd": "2027-01-03"
+     "first": "2026-12-21",
+     "last": "2027-08-22",
+     "feedEnd": "2027-08-22"
     }
    },
    "counties": {
@@ -2661,9 +2661,9 @@
       }
      },
      "service": {
-      "first": "2026-11-03",
-      "last": "2027-01-03",
-      "feedEnd": "2027-01-03"
+      "first": "2026-12-21",
+      "last": "2027-08-22",
+      "feedEnd": "2027-08-22"
      }
     }
    }
@@ -2681,7 +2681,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 1260,
@@ -2768,7 +2768,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 360,
@@ -2855,7 +2855,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 160,
@@ -2947,35 +2947,35 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
-     "total": 13583,
-     "yes": 13122,
+     "total": 13580,
+     "yes": 13119,
      "no": 454,
      "unknown": 7,
      "inheritedFromStation": 5,
      "fieldPresent": true
     },
     "trips": {
-     "total": 46784,
-     "yes": 42266,
-     "no": 4518,
+     "total": 44766,
+     "yes": 41562,
+     "no": 3204,
      "unknown": 0,
      "fieldPresent": true
     },
     "stations": {
      "total": 14,
-     "entrances": 46,
+     "entrances": 52,
      "pathways": {
       "file": true,
-      "total": 857,
+      "total": 885,
       "elevators": 27,
       "levels": true
      }
     },
     "service": {
-     "first": "2026-11-22",
+     "first": "2026-12-20",
      "last": "2027-02-20",
      "feedEnd": "2027-02-20"
     }
@@ -2999,38 +2999,38 @@
     },
     "42101": {
      "name": "Philadelphia",
-     "stops": 7943
+     "stops": 7940
     }
    },
    "feedScores": {
     "bus": {
      "stops": {
-      "total": 13427,
-      "yes": 13045,
+      "total": 13424,
+      "yes": 13042,
       "no": 375,
       "unknown": 7,
       "inheritedFromStation": 5,
       "fieldPresent": true
      },
      "trips": {
-      "total": 45439,
-      "yes": 40921,
-      "no": 4518,
+      "total": 43445,
+      "yes": 40241,
+      "no": 3204,
       "unknown": 0,
       "fieldPresent": true
      },
      "stations": {
       "total": 14,
-      "entrances": 46,
+      "entrances": 52,
       "pathways": {
        "file": true,
-       "total": 857,
+       "total": 885,
        "elevators": 27,
        "levels": true
       }
      },
      "service": {
-      "first": "2026-11-22",
+      "first": "2026-12-20",
       "last": "2027-02-20",
       "feedEnd": "2027-02-20"
      }
@@ -3045,8 +3045,8 @@
       "fieldPresent": true
      },
      "trips": {
-      "total": 1345,
-      "yes": 1345,
+      "total": 1321,
+      "yes": 1321,
       "no": 0,
       "unknown": 0,
       "fieldPresent": true
@@ -3062,7 +3062,7 @@
       }
      },
      "service": {
-      "first": "2026-11-22",
+      "first": "2026-12-20",
       "last": "2027-02-20",
       "feedEnd": "2027-02-20"
      }
@@ -3082,7 +3082,7 @@
     }
    ],
    "status": "ok",
-   "lastGood": "2026-12-15",
+   "lastGood": "2026-12-21",
    "score": {
     "stops": {
      "total": 1008,
@@ -3093,10 +3093,10 @@
      "fieldPresent": true
     },
     "trips": {
-     "total": 343,
+     "total": 344,
      "yes": 0,
      "no": 0,
-     "unknown": 343,
+     "unknown": 344,
      "fieldPresent": true
     },
     "stations": {
@@ -3110,7 +3110,7 @@
      }
     },
     "service": {
-     "first": "2026-11-24",
+     "first": "2026-12-16",
      "last": "2027-12-31",
      "feedEnd": "2027-12-31"
     }
@@ -3148,10 +3148,10 @@
       "fieldPresent": true
      },
      "trips": {
-      "total": 343,
+      "total": 344,
       "yes": 0,
       "no": 0,
-      "unknown": 343,
+      "unknown": 344,
       "fieldPresent": true
      },
      "stations": {
@@ -3165,7 +3165,7 @@
       }
      },
      "service": {
-      "first": "2026-11-24",
+      "first": "2026-12-16",
       "last": "2027-12-31",
       "feedEnd": "2027-12-31"
      }
@@ -3178,12 +3178,12 @@
   "scored": 33,
   "notReached": 0,
   "stale": 0,
-  "stopsTotal": 36697,
-  "stopsWithInfo": 13794,
+  "stopsTotal": 36694,
+  "stopsWithInfo": 13791,
   "stopsAllInfo": 1,
   "stopsNoInfo": 31,
-  "tripsTotal": 104619,
-  "tripsWithInfo": 65150,
+  "tripsTotal": 103697,
+  "tripsWithInfo": 63132,
   "tripsAllInfo": 5,
   "tripsNoInfo": 28,
   "withStations": 1,
