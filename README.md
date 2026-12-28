@@ -23,12 +23,12 @@ A blank answer doesn't mean a stop is inaccessible. It means the agency hasn't s
 ## By the numbers
 
 <!-- numbers:start -->
-*From the weekly check on December 21, 2026.*
+*From the weekly check on December 28, 2026.*
 
 - **33 of 33** agencies' feeds read
-- **13,791 of 36,694** stops (38%) say whether you can board with a wheelchair
+- **13,791 of 36,698** stops (38%) say whether you can board with a wheelchair
 - **1** agencies say it for every stop. **31** say it for none.
-- **63,132 of 103,697** scheduled trips (61%) say whether the vehicle has a wheelchair space
+- **63,132 of 103,786** scheduled trips (61%) say whether the vehicle has a wheelchair space
 - **1 of 1** agencies with stations publish step-by-step station paths
 <!-- numbers:end -->
 
